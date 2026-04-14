@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cbccpo66ekgxx"]
+
+[ext_resource type="Texture2D" uid="uid://drqvernf2xt4y" path="res://assets/tetrominoes.png" id="1_18f0b"]
+[ext_resource type="Script" uid="uid://xw1tqklvnjrt" path="res://scripts/peça.gd" id="2_lbd3g"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_opjtr"]
+texture = ExtResource("1_18f0b")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_r0mg4"]
+tile_size = Vector2i(32, 32)
+sources/0 = SubResource("TileSetAtlasSource_opjtr")
+
+[node name="Peça" type="TileMapLayer" unique_id=258249256]
+tile_set = SubResource("TileSet_r0mg4")
+rendering_quadrant_size = 32
+script = ExtResource("2_lbd3g")
